@@ -78,3 +78,23 @@ product performance, and regional trends.
 Built an interactive Microsoft Excel dashboard to analyze
 Superstore sales performance and generate actionable business
 insights for data-driven decision making.
+
+## Dashboard Preview
+
+![Dashboard Top](dashboard-top.png)
+
+![Dashboard Charts](dashboard-charts.png)
+
+## Business Insights
+
+![Business Insights](business-insights.png)
+
+## Project Summary
+
+![Project Summary](project-summary-top.png)
+
+![Project Summary](project-summary-bottom.png)
+
+## Monthly Sales Trend
+
+![Monthly Sales Trend](monthly-sales-trend.png)
