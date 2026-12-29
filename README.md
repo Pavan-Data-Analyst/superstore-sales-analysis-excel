@@ -81,9 +81,8 @@ insights for data-driven decision making.
 
 ## Dashboard Preview
 
-![Dashboard Top](dashboard-top.png)
+![Dashboard Top](Superstore Sales Analysis Dashboard.png)
 
-![Dashboard Charts](dashboard-charts.png)
 
 ## Business Insights
 
