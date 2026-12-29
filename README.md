@@ -86,7 +86,7 @@ insights for data-driven decision making.
 
 ## Business Insights
 
-![Business Insights](business-insights.png)
+![Business Insights](Business-Insights.png)
 
 ## Project Summary
 
